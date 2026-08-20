@@ -1,0 +1,244 @@
+{
+  "sessions": {
+    "stu-001:student-session-001": [
+      {
+        "role": "user",
+        "text": "What is my attendance?"
+      },
+      {
+        "role": "model",
+        "text": "Your current attendance is **92.5%**. \n\nYou've been present for **111 out of 120 school days** this term. Great job keeping your attendance up! \n\nIs there anything else you'd like to check today?"
+      },
+      {
+        "role": "user",
+        "text": "Explain me a topic."
+      },
+      {
+        "role": "model",
+        "text": "I'd be happy to help! What subject or topic would you like to explore today? \n\nJust let me know what you're studying or curious about, and we can go through it step by step!"
+      },
+      {
+        "role": "user",
+        "text": "Show me the latest school notices."
+      },
+      {
+        "role": "model",
+        "text": "I don't have direct access to the latest school notices in my system. \n\nI recommend checking your student portal, official school communication app, or notice board to stay updated on recent announcements. \n\nIs there anything else I can help you with today, like explaining a topic or checking your grades?"
+      },
+      {
+        "role": "user",
+        "text": "I want you to explain a concept. Ask me which subject and concept.\n\n[Authenticated student ID: stu-001]"
+      },
+      {
+        "role": "model",
+        "text": "I'd love to help! Which subject and concept would you like to explore today?"
+      },
+      {
+        "role": "user",
+        "text": "I want you to explain a concept. Ask me which subject and concept.\n\n[Authenticated student ID: stu-001]"
+      },
+      {
+        "role": "model",
+        "text": "Sure! What subject and concept would you like to go over today?"
+      },
+      {
+        "role": "user",
+        "text": "I want you to explain a concept. Ask me which subject and concept.\n\n[Authenticated student ID: stu-001]"
+      },
+      {
+        "role": "model",
+        "text": "I'm ready whenever you are! Which subject and concept would you like to explore?"
+      },
+      {
+        "role": "user",
+        "text": "can you explain me photoelectric effect\n\n[Authenticated student ID: stu-001]"
+      },
+      {
+        "role": "model",
+        "text": "I would be happy to explain the **photoelectric effect**! \n\nAt its core, the **photoelectric effect** happens when light shines on a metal surface, causing the metal to release electrons. \n\nHere is how to think about it in simple steps:\n\n---\n\n### 1. Light acts like tiny energy packets\nInstead of thinking of light only as continuous waves, imagine light is made up of tiny packets of energy called **photons**.\n\n### 2. Each photon hits an electron\nWhen light hits a metal surface, individual photons collide with individual electrons inside the metal. The photon transfers **all** of its energy to the electron in a split second.\n\n### 3. The \"Ticket Price\" (Work Function)\nElectrons are tightly held inside the metal. To escape, an electron needs a minimum amount of energy. Scientists call this minimum energy the **Work Function** ($\\Phi$). \n* If a photon has **less energy** than the work function, the electron cannot escape—no matter how bright or intense the light is!\n* If a photon has **equal to or more energy** than the work function, the electron absorbs the energy and pops out of the metal!\n\n### 4. Extra energy becomes speed\nIf the photon brings *more* energy than the work function requires, the extra energy turns into **kinetic energy** (speed) for the escaped electron:\n\n$$\\text{Photon Energy} = \\text{Work Function} + \\text{Kinetic Energy}$$\n$$hf = \\Phi + KE_{\\max}$$\n\n---\n\n### Key takeaway to remember:\n* **Higher Frequency (Color/Type of light):** Gives photons *more energy* per packet (e.g., UV light has high-energy photons, while Red light has low-energy photons).\n* **Higher Intensity (Brightness):** Means *more photons* are hitting the metal per second, but doesn't change the energy of individual photons.\n\n---\n\nDoes this step-by-step breakdown make sense, or would you like to try a quick practice question together?"
+      },
+      {
+        "role": "user",
+        "text": "Show me the latest important school notices.\n\n[Authenticated student ID: stu-001]"
+      },
+      {
+        "role": "model",
+        "text": "I don't have direct access to the latest school notices in my system. \n\nPlease check your student portal, the official school app, or your physical class notice board to see recent updates. \n\nIs there anything else I can help you with, like looking up your grades or explaining a concept?"
+      },
+      {
+        "role": "user",
+        "text": "Show me all my grades.\n\n[Authenticated student ID: stu-001]"
+      },
+      {
+        "role": "model",
+        "text": "Here are your current grades for this term:\n\n* **Science:** 91% (Grade: A)\n* **Mathematics:** 88% (Grade: A)\n* **English:** 84% (Grade: B+)\n\nGreat effort across your subjects! Is there a specific subject you'd like to review or get help with?"
+      },
+      {
+        "role": "user",
+        "text": "From now on, keep your answers short and conversational because I am using voice mode.\n\n[Authenticated student ID: stu-001]"
+      },
+      {
+        "role": "model",
+        "text": "Got it! I'll keep things short and easy to listen to. What would you like to talk about next?"
+      }
+    ],
+    "staff-001:staff-session-001": [
+      {
+        "role": "user",
+        "text": "hello"
+      },
+      {
+        "role": "model",
+        "text": "Hello. How can I assist you with your schedule, student performance lookups, or administrative tasks today?"
+      },
+      {
+        "role": "user",
+        "text": "mark rahul sharma present"
+      },
+      {
+        "role": "model",
+        "text": "I do not have the capability to modify or update attendance records directly. I can look up current attendance records for a student if you provide their Student ID, or I can escalate this request to administrative staff if you need assistance updating the record. \n\nPlease let me know how you would like to proceed."
+      },
+      {
+        "role": "user",
+        "text": "Hello"
+      },
+      {
+        "role": "model",
+        "text": "Hello! How can I assist you today?"
+      }
+    ],
+    "par-001:parent-session-001": [
+      {
+        "role": "user",
+        "text": "help me in payment of fees of my children"
+      },
+      {
+        "role": "model",
+        "text": "To help you check your child's fee details and guide you through the payment process, could you please provide your child's full name or student ID?"
+      },
+      {
+        "role": "user",
+        "text": "How much attendance does my child have?"
+      },
+      {
+        "role": "model",
+        "text": "To check your child's attendance record, could you please share their full name or student ID?"
+      }
+    ],
+    "staff-001:management-session-001": [
+      {
+        "role": "user",
+        "text": "Hello"
+      },
+      {
+        "role": "model",
+        "text": "Hello! How can I assist you today? Whether you need information on school policies, notices, procedures, or general updates, feel free to ask."
+      },
+      {
+        "role": "user",
+        "text": "Can you summarize the attendance of classes"
+      },
+      {
+        "role": "model",
+        "text": "I am unable to retrieve school-wide or aggregated class attendance summaries, as those administrative analytics are restricted. \n\nHowever, I can look up individual attendance records for specific students. If you need attendance details for a particular student, please provide their full name or Student ID."
+      },
+      {
+        "role": "user",
+        "text": "add student"
+      },
+      {
+        "role": "model",
+        "text": "Adding new student records to the system is an administrative task managed by the School Office/Admissions department. I cannot directly add a new student record.\n\nIf you need assistance with enrolling a new student or updating class rosters:\n1. Contact the **School Office / Admissions Office** with the student's registration details and documents.\n2. If you would like, I can escalate this request to the school administrator. \n\nWould you like me to connect you with the administrator?"
+      }
+    ],
+    "mgmt-001:management-session-001": [
+      {
+        "role": "user",
+        "text": "Show me students with low attendance."
+      },
+      {
+        "role": "model",
+        "text": "**School Attendance Summary**\n\n* **Total Enrollment:** 4 students\n* **Average Attendance Rate:** 42.6%\n\n*Note: To view specific attendance logs or identify individual students with low attendance, please provide specific Student IDs, or request an official detailed attendance report from the administration module.*"
+      },
+      {
+        "role": "user",
+        "text": "Give me an academic performance overview."
+      },
+      {
+        "role": "model",
+        "text": "### Academic & Operational Overview\n\n* **Total Enrolled Students:** 5\n* **Average Attendance Rate:** 34.1%\n* **Academic Performance:** Aggregated grade reports across individual courses are currently unavailable at the macro level.\n\n*For subject-specific metrics or individual student grade distributions, please specify a Student ID or Subject.*"
+      },
+      {
+        "role": "user",
+        "text": "Show me students with low attendance."
+      },
+      {
+        "role": "model",
+        "text": "### Attendance Overview\n\n* **Total Enrollment:** 6 students\n* **Average Attendance Rate:** 28.4%\n\nIndividual student attendance logs cannot be listed in bulk via macro analytics. To inspect a specific student's attendance record, please provide their Student ID."
+      },
+      {
+        "role": "user",
+        "text": "Give me a school attendance overview."
+      },
+      {
+        "role": "model",
+        "text": "### School Attendance Overview\n\n* **Total Enrolled Students:** 7\n* **Average Attendance Rate:** 24.4%\n\n*Note: For individual student attendance records or course-specific details, please provide a specific Student ID.*"
+      }
+    ]
+  },
+  "escalations": [
+    {
+      "id": "ESC-1787086768458",
+      "raisedBy": {
+        "id": "stu-001",
+        "role": "student",
+        "name": "Ragini Sharma"
+      },
+      "reason": "Student is asking for contact information for the principal.",
+      "urgency": "low",
+      "targetRole": "administrator",
+      "status": "open",
+      "createdAt": "2026-08-18T20:59:28.458Z"
+    },
+    {
+      "id": "ESC-1787087099172",
+      "raisedBy": {
+        "id": "stu-001",
+        "role": "student",
+        "name": "Ragini Sharma"
+      },
+      "reason": "Student requested assistance from an administrator to get a copy of their class schedule/timetable.",
+      "urgency": "low",
+      "targetRole": "administrator",
+      "status": "open",
+      "createdAt": "2026-08-18T21:04:59.172Z"
+    },
+    {
+      "id": "ESC-1787087445684",
+      "raisedBy": {
+        "id": "stu-001",
+        "role": "student",
+        "name": "Ragini Sharma"
+      },
+      "reason": "User requested class schedule, which cannot be retrieved directly, and is repeatedly sending greetings without progressing.",
+      "urgency": "low",
+      "targetRole": "administrator",
+      "status": "open",
+      "createdAt": "2026-08-18T21:10:45.684Z"
+    },
+    {
+      "id": "ESC-1787163347318",
+      "raisedBy": {
+        "id": "stu-001",
+        "role": "student",
+        "name": "Ragini Sharma"
+      },
+      "reason": "Student is requesting their daily class schedule/timetable for Student ID 787.",
+      "urgency": "low",
+      "targetRole": "administrator",
+      "status": "open",
+      "createdAt": "2026-08-19T18:15:47.318Z"
+    }
+  ]
+}

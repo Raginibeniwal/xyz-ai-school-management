@@ -1,0 +1,7 @@
+[
+  { "id": "stu-001", "role": "student", "name": "Ragini Sharma", "scopeId": null },
+  { "id": "par-001", "role": "parent", "name": "Mrs. Sharma", "scopeId": "stu-001" },
+  { "id": "par-002", "role": "parent", "name": "Mr. Mehta", "scopeId": "stu-002" },
+  { "id": "staff-001", "role": "staff", "name": "Mr. Verma", "scopeId": null },
+  { "id": "mgmt-001", "role": "management", "name": "Dr. Kapoor (Principal)", "scopeId": null }
+]

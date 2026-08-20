@@ -1,0 +1,160 @@
+[
+  {
+    "id": "stu-001",
+    "name": "Ragini Sharma",
+    "class": "10-B",
+    "parentId": "par-001",
+    "attendance": {
+      "percentage": 92.5,
+      "presentDays": 111,
+      "totalDays": 120
+    },
+    "grades": [
+      {
+        "subject": "Mathematics",
+        "score": 88,
+        "grade": "A"
+      },
+      {
+        "subject": "Science",
+        "score": 91,
+        "grade": "A"
+      },
+      {
+        "subject": "English",
+        "score": 84,
+        "grade": "B+"
+      }
+    ],
+    "feeStatus": {
+      "totalDue": 45000,
+      "paid": 45000,
+      "pending": 0,
+      "nextDueDate": null
+    }
+  },
+  {
+    "id": "stu-002",
+    "name": "Arjun Mehta",
+    "class": "9-A",
+    "parentId": "par-002",
+    "attendance": {
+      "percentage": 78,
+      "presentDays": 94,
+      "totalDays": 120
+    },
+    "grades": [
+      {
+        "subject": "Mathematics",
+        "score": 72,
+        "grade": "B"
+      },
+      {
+        "subject": "Science",
+        "score": 68,
+        "grade": "B-"
+      },
+      {
+        "subject": "English",
+        "score": 75,
+        "grade": "B"
+      }
+    ],
+    "feeStatus": {
+      "totalDue": 42000,
+      "paid": 30000,
+      "pending": 12000,
+      "nextDueDate": "2026-09-15"
+    }
+  },
+  {
+    "id": "stu-003",
+    "name": "Aman Kumar",
+    "class": "10-B",
+    "parentId": "parent-003",
+    "attendance": {
+      "percentage": 0,
+      "presentDays": 0,
+      "totalDays": 0
+    },
+    "grades": [],
+    "feeStatus": {
+      "totalDue": 0,
+      "paid": 0,
+      "pending": 0,
+      "nextDueDate": null
+    }
+  },
+  {
+    "id": "stu-004",
+    "name": "Archna",
+    "class": "10-A",
+    "parentId": "parent-004",
+    "attendance": {
+      "percentage": 0,
+      "presentDays": 0,
+      "totalDays": 0
+    },
+    "grades": [],
+    "feeStatus": {
+      "totalDue": 0,
+      "paid": 0,
+      "pending": 0,
+      "nextDueDate": null
+    }
+  },
+  {
+    "id": "stu-005",
+    "name": "ragini beniwal",
+    "class": "10-A",
+    "parentId": "parent-005",
+    "attendance": {
+      "percentage": 0,
+      "presentDays": 0,
+      "totalDays": 0
+    },
+    "grades": [],
+    "feeStatus": {
+      "totalDue": 0,
+      "paid": 0,
+      "pending": 0,
+      "nextDueDate": null
+    }
+  },
+  {
+    "id": "stu-006",
+    "name": "niketan",
+    "class": "10-A",
+    "parentId": "parent-006",
+    "attendance": {
+      "percentage": 0,
+      "presentDays": 0,
+      "totalDays": 0
+    },
+    "grades": [],
+    "feeStatus": {
+      "totalDue": 0,
+      "paid": 0,
+      "pending": 0,
+      "nextDueDate": null
+    }
+  },
+  {
+    "id": "stu-007",
+    "name": "Kaniksha",
+    "class": "10-A",
+    "parentId": "parent-007",
+    "attendance": {
+      "percentage": 0,
+      "presentDays": 0,
+      "totalDays": 0
+    },
+    "grades": [],
+    "feeStatus": {
+      "totalDue": 0,
+      "paid": 0,
+      "pending": 0,
+      "nextDueDate": null
+    }
+  }
+]

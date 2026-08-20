@@ -1,0 +1,13 @@
+[
+  {
+    "id": "staff-001",
+    "name": "Mr. Verma",
+    "subject": "Mathematics",
+    "classesAssigned": ["10-B", "9-A"],
+    "schedule": [
+      { "day": "Monday", "period": 1, "class": "10-B" },
+      { "day": "Monday", "period": 3, "class": "9-A" },
+      { "day": "Wednesday", "period": 2, "class": "10-B" }
+    ]
+  }
+]
